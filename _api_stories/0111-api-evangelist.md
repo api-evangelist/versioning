@@ -1,7 +1,7 @@
 ---
-title: OpenAPI Overlays for Batch and Reusable Modifications Across Many Specs
-link: http://apievangelist.com/2026/07/27/openapi-overlays-for-batch-and-reusable-modifications/
-published: '2026-07-27'
+title: OpenAPI Overlays for Deprecation and Migration Choreography
+link: http://apievangelist.com/2026/08/14/openapi-overlays-for-deprecation-and-migration-choreography/
+published: '2026-08-14'
 provider: api-evangelist
 repo: https://github.com/api-evangelist/api-evangelist
 domain: apievangelist.com
