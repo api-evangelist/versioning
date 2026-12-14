@@ -1,7 +1,7 @@
 ---
-title: How to Publish an MCP Server to the Official MCP Registry
-link: https://mcp.tc/blog/publish-mcp-server-mcp-registry
-published: '2026-10-15'
+title: 'MCP Stateless Migration: Moving a Server to the 2026-07-28 Spec'
+link: https://mcp.tc/blog/mcp-stateless-migration
+published: '2026-10-26'
 provider: mcp-tc
 repo: https://github.com/api-evangelist/mcp-tc
 domain: mcp.tc
