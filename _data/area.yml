@@ -6,7 +6,7 @@ meta:
     those changes explicit, reviewable, and reversible. This collection brings together
     versioning approaches like SemVer and CalVer, registry-driven schema evolution
     platforms (Apollo, Buf, Apicurio, Confluent Schema Registry), spec-diff tools
-    (oasdiff, Optic, Bump.sh, GraphQL Inspector), API documentation versioning (Stoplight,
+    (oasdiff, openapi-diff, Bump.sh, GraphQL Inspector), API documentation versioning (Stoplight,
     Scalar, Bump.sh), versioning headers and sunsetting practices (Stripe API Versioning,
     Sunset Header), and dependency-versioning automation (Dependabot, Renovate, Conventional
     Commits).
@@ -112,7 +112,7 @@ features:
     (YYYY.MM) give API and library producers a shared vocabulary for communicating
     compatibility and release cadence to consumers.
 - name: Breaking Change Detection
-  description: Spec-diff tools like oasdiff, openapi-diff, Optic, and GraphQL Inspector
+  description: Spec-diff tools like oasdiff, openapi-diff, and GraphQL Inspector
     compare two versions of an API specification and classify changes as breaking,
     non-breaking, or unclassified before they ship to production.
 - name: Schema Registries and Evolution
@@ -141,7 +141,7 @@ features:
     upstream.
 use_cases:
 - name: Pre-Merge Breaking Change Gate
-  description: Run oasdiff or Optic in CI on every pull request that touches the OpenAPI
+  description: Run oasdiff in CI on every pull request that touches the OpenAPI
     spec and block the merge if breaking changes are introduced without an explicit
     major version bump.
 - name: Date-Pinned API Versions
@@ -174,7 +174,7 @@ integrations:
   description: Open-source CLI and library that compares two OpenAPI specifications
     and classifies every change as breaking or non-breaking, with rule-level configuration.
 - name: Optic
-  description: API change-management platform that captures real traffic, generates
+  description: Archived by its maintainers in January 2026 and no longer maintained. API change-management platform that captures real traffic, generates
     OpenAPI, and gates pull requests on breaking changes against the existing spec.
 - name: Bump.sh
   description: API documentation and changelog platform that publishes per-version
