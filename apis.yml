@@ -4,7 +4,7 @@ kind: topic
 description: >-
   An index and topic collection covering API versioning patterns, schema evolution, and breaking-change detection across the API lifecycle. API versioning communicates change to consumers, while
   schema versioning and diff tooling makes those changes explicit, reviewable, and reversible. This collection brings together versioning approaches like SemVer and CalVer, registry-driven schema
-  evolution platforms (Apollo, Buf, Apicurio, Confluent Schema Registry), spec-diff tools (oasdiff, Optic, Bump.sh, GraphQL Inspector), API documentation versioning (Stoplight, Scalar, Bump.sh),
+  evolution platforms (Apollo, Buf, Apicurio, Confluent Schema Registry), spec-diff tools (oasdiff, openapi-diff, Bump.sh, GraphQL Inspector), API documentation versioning (Stoplight, Scalar, Bump.sh),
   versioning headers and sunsetting practices (Stripe API Versioning, Sunset Header), and dependency-versioning automation (Dependabot, Renovate, Conventional Commits).
 type: Index
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/apis-json-logo.jpg
@@ -90,7 +90,7 @@ common:
   - name: Semantic and Calendar Versioning
     description: Established conventions like SemVer (MAJOR.MINOR.PATCH) and CalVer (YYYY.MM) give API and library producers a shared vocabulary for communicating compatibility and release cadence to consumers.
   - name: Breaking Change Detection
-    description: Spec-diff tools like oasdiff, openapi-diff, Optic, and GraphQL Inspector compare two versions of an API specification and classify changes as breaking, non-breaking, or unclassified before they ship to production.
+    description: Spec-diff tools like oasdiff, openapi-diff, and GraphQL Inspector compare two versions of an API specification and classify changes as breaking, non-breaking, or unclassified before they ship to production.
   - name: Schema Registries and Evolution
     description: Platforms like Apicurio, Confluent Schema Registry, Buf Schema Registry, and Apollo GraphOS track every version of a schema, enforce compatibility rules (backward, forward, full), and prevent incompatible deploys.
   - name: API Version Headers and Date-Based Versioning
@@ -106,7 +106,7 @@ common:
 - type: UseCases
   data:
   - name: Pre-Merge Breaking Change Gate
-    description: Run oasdiff or Optic in CI on every pull request that touches the OpenAPI spec and block the merge if breaking changes are introduced without an explicit major version bump.
+    description: Run oasdiff in CI on every pull request that touches the OpenAPI spec and block the merge if breaking changes are introduced without an explicit major version bump.
   - name: Date-Pinned API Versions
     description: Issue per-account or per-request API versions (e.g. Stripe's 2024-04-10 versioning) so customer integrations remain stable while the platform iterates rapidly behind the scenes.
   - name: Schema Registry Compatibility Enforcement
@@ -126,7 +126,7 @@ common:
   - name: Oasdiff
     description: Open-source CLI and library that compares two OpenAPI specifications and classifies every change as breaking or non-breaking, with rule-level configuration.
   - name: Optic
-    description: API change-management platform that captures real traffic, generates OpenAPI, and gates pull requests on breaking changes against the existing spec.
+    description: Archived by its maintainers in January 2026 and no longer maintained. API change-management platform that captures real traffic, generates OpenAPI, and gates pull requests on breaking changes against the existing spec.
   - name: Bump.sh
     description: API documentation and changelog platform that publishes per-version OpenAPI and AsyncAPI references and surfaces diffs between releases.
   - name: Buf
